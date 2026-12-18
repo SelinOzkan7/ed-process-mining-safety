@@ -15,11 +15,9 @@ An end-to-end **Process Mining**, **Declarative Conformance Checking (LTL)**, an
 
 ```text
 ed-process-mining-safety/
-├── notebooks/
-│   └── 01_ed_safety_analysis.ipynb
-├── docs/
-│   ├── Report.pdf
-│   └── Presentation.pdf
+├── 01_ed_safety_analysis.ipynb
+├── Report.pdf
+├── Presentation.pdf
 └── README.md
 ```
 
