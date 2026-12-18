@@ -17,8 +17,8 @@ An end-to-end **Process Mining**, **Declarative Conformance Checking (LTL)**, an
 ```text
 ed-process-mining-safety/
 ├── 01_ed_safety_analysis.ipynb
-├── Report.pdf
-├── Presentation.pdf
+├── Beyond Throughput - Presentation Slides.pdf
+├── Beyond Throughput - ED Process Mining Report.pdf
 └── README.md
 ```
 
