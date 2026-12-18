@@ -10,6 +10,7 @@ An end-to-end **Process Mining**, **Declarative Conformance Checking (LTL)**, an
 * **Comparative PM (`3.3`):** `ADMITTED` patients (n=610, median **5.60h**, **15.0 events**) undergo nearly double the process interactions of `HOME` patients (n=1,096, median **4.60h**, **8.0 events**).
 * **Declarative LTL Safety Rule (`3.5`):** Checking whether a `Vital sign check` follows the last `Medicine dispensations` before discharge revealed violations in **299 / 1,218 medicated stays (24.5%)**, including **23.8% (66 / 277)** of high-risk Opioid/Benzodiazepine cases (`ELOPED`: 69.2%, `ADMITTED`: 28.2%, `HOME`: 21.3%, `TRANSFER`: 9.5%).
 * **Early-Prefix Trace Encoding (`3.6`):** Predicting `ADMITTED` vs `HOME` at prefix length **k=4** (5-fold CV, Random Forest) achieves **AUC 0.787** for both **Aggregation** (F1 **0.651**) and **Index-based** (F1 0.640) encoding.
+* **Pattern-Based Variant Analysis (`Scenario Q5`):** Using the Appendix medical thresholds (`fever >= 100°F`, `HR > 100`, `RR > 20`, `O2 < 90%`, `Acuity 1–3`), each stay is encoded as a 5-bit binary vector (`V10101`). This reduces 1,114 noisy activity-order variants into compact clinical cohorts, revealing which abnormal physiological profiles drive the longest LoS, highest admission rates, and LTL safety violations.
 
 ## Repository Structure
 
